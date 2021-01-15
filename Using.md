@@ -1,19 +1,16 @@
 
-To use Android Library you must do three things.
-
-## Use Java Library
-See [Using](https://github.com/PhenoLibs/JavaLibraryBuilder/wiki/Using) Java Library Wiki page.
+To use PhenoLib:
 
 ## Project `build.gradle` File
-Find the `allprojects` object.  Inside of it find the `repositories` object.  Add
-```javascript
-maven { url "https://dl.bintray.com/pheno-apps/pheno-apps-android-library" }
+In the `allprojects` object, add
+```
+maven { url "https://dl.bintray.com/trife/PhenoLib/" }
 ```
 to `repositories`.
 
 ## Module `build.gradle` File
-Find the `dependencies` object.  Add
-```javascript
-implementation "org.phenoapps:androidlibrary:1.0.0"
+Add
+```
+implementation 'org.phenoapps:phenolib:0.9.6'
 ```
 to `dependencies`.
