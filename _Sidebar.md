@@ -1,8 +1,8 @@
 # PhenoLib Wiki
 * ### [Home][home]
 * ### [Using][using]
-* ### [Components][components]
 * ### [Developing][developing]
+* ### [Components][components]
 * ### [Status][status]
 
 [home]: https://github.com/PhenoApps/PhenoLib/wiki
