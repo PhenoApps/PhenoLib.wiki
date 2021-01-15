@@ -1,9 +1,9 @@
 # PhenoLib Wiki
-## [Home][home]
-## [Using][using]
-## [Components][components]
-## [Developing][developing]
-## [Status][status]
+* ### [Home][home]
+* ### [Using][using]
+* ### [Components][components]
+* ### [Developing][developing]
+* ### [Status][status]
 
 [home]: https://github.com/PhenoApps/PhenoLib/wiki
 [using]: https://github.com/PhenoApps/PhenoLib/wiki/Using
